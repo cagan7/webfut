@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4 Büyük Takım Oyuncu Değerleri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>4 Büyük Takım Oyuncu Piyasa Değerleri</h1>
+    <table id="players-table">
+        <thead>
+            <tr>
+                <th>Takım</th>
+                <th>Oyuncu</th>
+                <th>Mevki</th>
+                <th>Yaş</th>
+                <th>Piyasa Değeri</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- JavaScript buraya veri ekleyecek -->
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>

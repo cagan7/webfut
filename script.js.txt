@@ -1,0 +1,22 @@
+// Oyuncu verileri
+const players = [
+    { team: "Galatasaray", name: "Mauro Icardi", position: "Forvet", age: 30, value: "15M €" },
+    { team: "Fenerbahçe", name: "Edin Džeko", position: "Forvet", age: 37, value: "2M €" },
+    { team: "Beşiktaş", name: "Vincent Aboubakar", position: "Forvet", age: 32, value: "6M €" },
+    { team: "Trabzonspor", name: "Edin Višća", position: "Orta Saha", age: 33, value: "3M €" }
+];
+
+// Tabloya veri ekleme
+const tableBody = document.querySelector("#players-table tbody");
+
+players.forEach(player => {
+    const row = document.createElement("tr");
+    row.innerHTML = `
+        <td>${player.team}</td>
+        <td>${player.name}</td>
+        <td>${player.position}</td>
+        <td>${player.age}</td>
+        <td>${player.value}</td>
+    `;
+    tableBody.appendChild(row);
+});
